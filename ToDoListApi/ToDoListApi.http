@@ -1,0 +1,7 @@
+@rootURL = http://localhost:5194
+
+GET {{ToDoListApi_HostAddress}}
+Accept: application/json
+
+###
+GET{{}}
